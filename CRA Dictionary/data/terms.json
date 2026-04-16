@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "btc",
+    "abbr": "BTC",
+    "term": "Bitcoin",
+    "category": "General",
+    "level": "beginner",
+    "plainEnglish": "Digital gold. The original cryptocurrency — a fixed-supply store of value with no company or government behind it.",
+    "technical": "A decentralised, fixed-supply (21M) peer-to-peer electronic cash system secured by Proof of Work. The largest crypto asset by market cap.",
+    "analogy": "Think of it like owning a bar of gold, except it lives on the internet and you can send it anywhere in seconds."
+  },
+  {
+    "id": "eth",
+    "abbr": "ETH",
+    "term": "Ethereum",
+    "category": "General",
+    "level": "beginner",
+    "plainEnglish": "A programmable blockchain — think of it as an app store where developers build financial tools, games, and ownership records.",
+    "technical": "A programmable L1 blockchain supporting smart contracts and EVM-compatible dApps. Transitioned to Proof of Stake via the Merge in 2022.",
+    "analogy": "If Bitcoin is gold, Ethereum is the city built around it — businesses, contracts, and apps all running on one shared system."
+  },
+  {
+    "id": "wallet",
+    "abbr": "Wallet",
+    "term": "Crypto Wallet",
+    "category": "Technology",
+    "level": "beginner",
+    "plainEnglish": "Your personal key to the crypto world. It holds the passwords (private keys) that prove you own your assets.",
+    "technical": "Software or hardware storing private keys, enabling users to sign transactions and interact with blockchain networks. e.g. MetaMask (hot wallet), Ledger (cold wallet).",
+    "analogy": "Like a keyring, not a purse. The crypto stays on the blockchain — your wallet just holds the keys to access it."
+  },
+  {
+    "id": "seed-phrase",
+    "abbr": "Seed Phrase",
+    "term": "Recovery Seed Phrase",
+    "category": "Technology",
+    "level": "beginner",
+    "plainEnglish": "A set of 12–24 words that is the master key to your entire wallet. Anyone who has it can access all your funds. Never share it.",
+    "technical": "A BIP-39 mnemonic — a human-readable encoding of a wallet's master private key used for backup and recovery.",
+    "analogy": "It's the combination to your vault. Lose it and you're locked out forever. Share it and someone else owns everything inside."
+  },
+  {
+    "id": "private-key",
+    "abbr": "Private Key",
+    "term": "Private Key",
+    "category": "Technology",
+    "level": "beginner",
+    "plainEnglish": "A secret code that proves you own your crypto and lets you send it. Losing it means losing access. Sharing it means losing your funds.",
+    "technical": "A 256-bit cryptographic number from which your public address is derived. Used to sign transactions. Must never be exposed.",
+    "analogy": "Like your ATM PIN — except if someone gets it, there's no bank to call for help."
+  },
+  {
+    "id": "cold-hot-wallet",
+    "abbr": "Cold / Hot Wallet",
+    "term": "Cold & Hot Wallet",
+    "category": "Technology",
+    "level": "beginner",
+    "plainEnglish": "Hot wallet = connected to the internet (convenient but riskier). Cold wallet = offline device (more secure, best for large holdings).",
+    "technical": "Hot: internet-connected software wallet (MetaMask, exchange). Cold: air-gapped hardware device (Ledger, Trezor) minimising attack surface.",
+    "analogy": "Hot wallet is your physical wallet for day-to-day spending. Cold wallet is the safe bolted to the floor at home."
+  },
+  {
+    "id": "on-chain-off-chain",
+    "abbr": "On-chain / Off-chain",
+    "term": "On-chain vs Off-chain",
+    "category": "Technology",
+    "level": "beginner",
+    "plainEnglish": "On-chain means recorded directly on the blockchain — transparent and permanent. Off-chain means happening outside it.",
+    "technical": "On-chain: state changes recorded and verified by blockchain consensus. Off-chain: interactions handled outside the chain, often for speed or cost.",
+    "analogy": "On-chain is like a public notice board — everyone can see it and it can't be changed. Off-chain is a private notebook."
+  },
+  {
+    "id": "gas",
+    "abbr": "Gas",
+    "term": "Gas Fees",
+    "category": "Technology",
+    "level": "beginner",
+    "plainEnglish": "The small fee you pay to process a transaction on Ethereum. The more complex or urgent the transaction, the more it costs.",
+    "technical": "Fees denominated in ETH/Gwei paid to validators compensating computational cost of executing transactions or smart contracts.",
+    "analogy": "Paying the network's workers to do the job. Busier network = more expensive stamp."
+  },
+  {
+    "id": "gwei",
+    "abbr": "Gwei",
+    "term": "Gigawei",
+    "category": "Technology",
+    "level": "intermediate",
+    "plainEnglish": "A tiny unit of Ethereum used to price gas fees. 1 ETH equals 1 billion Gwei.",
+    "technical": "A denomination of ETH. 1 ETH = 1,000,000,000 Gwei. Commonly used to express gas prices.",
+    "analogy": "Like cents to a dollar — you use Gwei to talk about small fractions of ETH."
+  },
+  {
+    "id": "mempool",
+    "abbr": "Mempool",
+    "term": "Memory Pool",
+    "category": "Technology",
+    "level": "advanced",
+    "plainEnglish": "The waiting room for crypto transactions. Before a transaction is confirmed, it sits here until a validator picks it up.",
+    "technical": "The queue of pending transactions waiting to be picked up and included in a block by validators or miners.",
+    "analogy": "Like a queue at a ticket counter — your transaction waits its turn to be processed."
+  },
+  {
+    "id": "smart-contract",
+    "abbr": "Smart Contract",
+    "term": "Smart Contract",
+    "category": "Technology",
+    "level": "intermediate",
+    "plainEnglish": "Self-executing code on a blockchain that automatically does what it's programmed to do — no middleman, no delays, no human needed.",
+    "technical": "Immutable on-chain code that executes predetermined logic when conditions are met, enabling trustless and permissionless interactions.",
+    "analogy": "Like a vending machine. Put in the right input, get the programmed output. No cashier required."
+  },
+  {
+    "id": "eoa",
+    "abbr": "EOA",
+    "term": "Externally Owned Account",
+    "category": "Technology",
+    "level": "advanced",
+    "plainEnglish": "A standard blockchain address controlled by a person (via private key), as opposed to one controlled by a smart contract.",
+    "technical": "A standard blockchain address controlled by a private key (human-owned), as opposed to a smart contract address.",
+    "analogy": "Your personal bank account vs. a company's automatically managed escrow account."
+  },
+  {
+    "id": "evm",
+    "abbr": "EVM",
+    "term": "Ethereum Virtual Machine",
+    "category": "Technology",
+    "level": "advanced",
+    "plainEnglish": "The engine that runs smart contracts on Ethereum. Many other blockchains copy it so developers can use the same code across chains.",
+    "technical": "The computation environment that executes smart contracts on Ethereum and EVM-compatible chains. The standard for smart contract development.",
+    "analogy": "Like the operating system on your computer — apps are built for it, and compatible chains run the same apps."
+  },
+  {
+    "id": "audit",
+    "abbr": "Audit",
+    "term": "Smart Contract Audit",
+    "category": "Technology",
+    "level": "intermediate",
+    "plainEnglish": "An independent security review of a project's code before launch to find bugs and vulnerabilities that could put funds at risk.",
+    "technical": "A security review of smart contract code by an external firm to identify bugs, vulnerabilities, and risks before deployment.",
+    "analogy": "Like a building inspection before you move in — you want someone to check for structural problems before it's too late."
+  },
+  {
+    "id": "multisig",
+    "abbr": "Multisig",
+    "term": "Multi-Signature Wallet",
+    "category": "Technology",
+    "level": "intermediate",
+    "plainEnglish": "A wallet that requires multiple people to approve a transaction before it goes through — like needing two keys to open a safe.",
+    "technical": "A wallet requiring signatures from multiple parties (M-of-N) before executing a transaction, improving security for treasuries and DAOs.",
+    "analogy": "Like a bank vault that needs two managers with two different keys to open. Extra security, shared control."
+  },
+  {
+    "id": "oracle",
+    "abbr": "Oracle",
+    "term": "Blockchain Oracle",
+    "category": "Technology",
+    "level": "intermediate",
+    "plainEnglish": "A service that feeds real-world data (like prices or sports results) into a blockchain so smart contracts can react to it.",
+    "technical": "A service that brings off-chain real-world data onto a blockchain so smart contracts can act on external information. e.g. Chainlink, Pyth Network.",
+    "analogy": "Like a trusted news feed for smart contracts — they can't see the outside world on their own, so oracles bring it to them."
+  },
+  {
+    "id": "bridge",
+    "abbr": "Bridge",
+    "term": "Cross-Chain Bridge",
+    "category": "Technology",
+    "level": "intermediate",
+    "plainEnglish": "A tool that moves your crypto from one blockchain to another — like transferring funds between different banking systems.",
+    "technical": "A cross-chain protocol enabling transfer of assets or data between independent blockchains. Historically a major attack surface. e.g. Stargate, Wormhole, LayerZero.",
+    "analogy": "Like a currency exchange at the airport — you go in with euros and come out with dollars, ready to spend locally."
+  },
+  {
+    "id": "mev",
+    "abbr": "MEV",
+    "term": "Maximal Extractable Value",
+    "category": "Technology",
+    "level": "advanced",
+    "plainEnglish": "Profit that validators or bots extract by reordering or inserting transactions in a block before yours goes through — often at your expense.",
+    "technical": "Profit extracted by validators/miners by reordering, inserting, or censoring transactions within a block. Includes front-running and sandwich attacks.",
+    "analogy": "Like a market trader who sees your buy order coming, buys first, then sells to you at a higher price. Front-running."
+  },
+  {
+    "id": "fork",
+    "abbr": "Fork",
+    "term": "Blockchain Fork",
+    "category": "Technology",
+    "level": "intermediate",
+    "plainEnglish": "A change to a blockchain's rules. A soft fork is a minor update; a hard fork is a major split that creates two separate blockchains.",
+    "technical": "A change to blockchain protocol rules. A soft fork is backward-compatible; a hard fork creates a permanent split into two chains. e.g. Bitcoin Cash was a hard fork of Bitcoin.",
+    "analogy": "Like a road splitting in two. Everyone must choose which path to follow — and sometimes both roads keep going separately."
+  },
+  {
+    "id": "pow",
+    "abbr": "PoW",
+    "term": "Proof of Work",
+    "category": "Technology",
+    "level": "intermediate",
+    "plainEnglish": "A system where computers compete to solve hard puzzles to add new transactions to the blockchain. The winner gets the block reward.",
+    "technical": "A consensus mechanism where miners solve computational puzzles to validate blocks. Energy-intensive but highly secure. Used by Bitcoin.",
+    "analogy": "Like a gold mining competition — the one who digs fastest finds the gold, but everyone burns energy trying."
+  },
+  {
+    "id": "pos",
+    "abbr": "PoS",
+    "term": "Proof of Stake",
+    "category": "Technology",
+    "level": "intermediate",
+    "plainEnglish": "A system where validators lock up crypto as collateral to earn the right to confirm transactions. More energy-efficient than mining.",
+    "technical": "A consensus mechanism where validators stake tokens as collateral to propose and attest to blocks. More energy-efficient than PoW. e.g. Ethereum post-merge uses PoS.",
+    "analogy": "Like putting down a deposit to become a referee. Cheat and you lose your deposit. Play fair and earn a fee."
+  },
+  {
+    "id": "poh",
+    "abbr": "PoH",
+    "term": "Proof of History",
+    "category": "Technology",
+    "level": "advanced",
+    "plainEnglish": "Solana's method of stamping a verifiable timestamp into the blockchain so the network can process transactions at extreme speed.",
+    "technical": "Solana's mechanism for encoding the passage of time cryptographically, enabling high-throughput ordering of transactions.",
+    "analogy": "Like a stopwatch built into the blockchain — everyone agrees on the exact time without needing to check with each other."
+  },
+  {
+    "id": "l1",
+    "abbr": "L1",
+    "term": "Layer 1",
+    "category": "Technology",
+    "level": "beginner",
+    "plainEnglish": "The base blockchain — the foundation everything else is built on. It handles final settlement and security.",
+    "technical": "A base blockchain network with its own consensus mechanism and security. The foundational settlement layer. e.g. Bitcoin, Ethereum, Solana, Avalanche.",
+    "analogy": "The ground floor of a building. Everything above relies on it being solid."
+  },
+  {
+    "id": "l2",
+    "abbr": "L2",
+    "term": "Layer 2",
+    "category": "Technology",
+    "level": "intermediate",
+    "plainEnglish": "A faster, cheaper network built on top of a base blockchain. It processes transactions quickly and periodically settles them on L1.",
+    "technical": "A scaling solution built on top of an L1 that processes transactions off-chain and settles proofs or batches to the base layer. e.g. Arbitrum, Optimism, Base, zkSync.",
+    "analogy": "A fast lane built above the motorway — same destination, less traffic, lower toll."
+  },
+  {
+    "id": "zk",
+    "abbr": "ZK",
+    "term": "Zero Knowledge Proof",
+    "category": "Technology",
+    "level": "advanced",
+    "plainEnglish": "A way to prove you know something or did something without revealing any of the underlying details. Used for privacy and faster L2s.",
+    "technical": "A cryptographic method allowing one party to prove knowledge of information without revealing the information itself. Used in privacy and L2 scaling.",
+    "analogy": "Proving you're over 18 without showing your full ID — just a verified yes/no with no extra info."
+  },
+  {
+    "id": "interop",
+    "abbr": "Interop",
+    "term": "Interoperability",
+    "category": "Technology",
+    "level": "intermediate",
+    "plainEnglish": "The ability of different blockchains to talk to each other and share assets or data seamlessly.",
+    "technical": "The ability of different blockchains or protocols to communicate and exchange value or data with each other.",
+    "analogy": "Like different countries' banking systems being able to send money to each other without friction."
+  },
+  {
+    "id": "permissioned",
+    "abbr": "Permissioned",
+    "term": "Permissioned Blockchain",
+    "category": "Technology",
+    "level": "advanced",
+    "plainEnglish": "A blockchain where only approved participants can join and validate transactions — often used by enterprises and institutions.",
+    "technical": "A blockchain where access and participation is restricted to approved entities, as opposed to permissionless public chains.",
+    "analogy": "Like a members-only club vs. a public park. Access is controlled and restricted to approved entities."
+  },
+  {
+    "id": "defi",
+    "abbr": "DeFi",
+    "term": "Decentralised Finance",
+    "category": "DeFi",
+    "level": "beginner",
+    "plainEnglish": "Financial services — saving, borrowing, trading — that run automatically on code with no bank or company in the middle.",
+    "technical": "An ecosystem of smart-contract-based financial protocols enabling permissionless lending, trading, and yield generation on-chain.",
+    "analogy": "Like a vending machine bank. Fully automated, open 24/7, no manager needed."
+  },
+  {
+    "id": "dex",
+    "abbr": "DEX",
+    "term": "Decentralised Exchange",
+    "category": "DeFi",
+    "level": "intermediate",
+    "plainEnglish": "A crypto trading platform with no company behind it — just code. You stay in control of your funds the whole time.",
+    "technical": "A non-custodial on-chain trading protocol using AMMs or order books where trades settle via smart contracts. e.g. Uniswap, dYdX, Jupiter on Solana.",
+    "analogy": "Like a farmers' market instead of a supermarket. No middleman — you deal directly, peer-to-peer."
+  },
+  {
+    "id": "amm",
+    "abbr": "AMM",
+    "term": "Automated Market Maker",
+    "category": "DeFi",
+    "level": "intermediate",
+    "plainEnglish": "The mechanism behind most DEXs — instead of matching buyers and sellers, it uses a pool of funds and a formula to set prices automatically.",
+    "technical": "A smart contract that enables trading using liquidity pools and a pricing formula (e.g. x·y=k) instead of an order book. e.g. Uniswap V3 uses concentrated liquidity AMM.",
+    "analogy": "Like an automatic pricing machine. It always has stock and always has a price — no need to find a seller."
+  },
+  {
+    "id": "tvl",
+    "abbr": "TVL",
+    "term": "Total Value Locked",
+    "category": "DeFi",
+    "level": "intermediate",
+    "plainEnglish": "The total amount of money deposited into a DeFi protocol. A key metric for measuring how popular and trusted a platform is.",
+    "technical": "The total USD value of assets deposited into a DeFi protocol. A key metric for measuring protocol adoption and health.",
+    "analogy": "Like total deposits in a bank — the higher it is, the more people trust and use it."
+  },
+  {
+    "id": "lp",
+    "abbr": "LP",
+    "term": "Liquidity Provider",
+    "category": "DeFi",
+    "level": "intermediate",
+    "plainEnglish": "Someone who deposits funds into a DEX pool to enable trading, earning a share of trading fees in return.",
+    "technical": "A user who deposits assets into a DEX liquidity pool to enable trading, earning fees and sometimes token rewards in return.",
+    "analogy": "Like stocking a shop's shelves. Others buy and sell — you earn a cut just for keeping the inventory available."
+  },
+  {
+    "id": "il",
+    "abbr": "IL",
+    "term": "Impermanent Loss",
+    "category": "DeFi",
+    "level": "advanced",
+    "plainEnglish": "A loss liquidity providers can experience when the price of their deposited tokens changes. Only becomes real when you withdraw.",
+    "technical": "The temporary loss experienced by LPs when the price ratio of their deposited tokens changes vs. simply holding. Realised only on withdrawal.",
+    "analogy": "Like renting out two items and one becomes much more valuable while it's gone — you could have made more just holding it."
+  },
+  {
+    "id": "ido",
+    "abbr": "IDO",
+    "term": "Initial DEX Offering",
+    "category": "DeFi",
+    "level": "intermediate",
+    "plainEnglish": "A token launch done directly on a decentralised exchange — open to anyone, no central company controlling who gets access.",
+    "technical": "A token launch conducted on a decentralised exchange, allowing public participation without a centralised gatekeeper.",
+    "analogy": "Like a public IPO but on a blockchain exchange with no underwriter or bank gatekeeping participation."
+  },
+  {
+    "id": "yield",
+    "abbr": "Yield",
+    "term": "Yield / Yield Farming",
+    "category": "DeFi",
+    "level": "intermediate",
+    "plainEnglish": "The return you earn by putting your crypto to work in DeFi — lending it, staking it, or providing liquidity.",
+    "technical": "Returns generated from deploying capital into DeFi protocols via lending, liquidity provision, or staking. Often expressed as APY.",
+    "analogy": "Like renting out a property. Your capital earns income while you still own it."
+  },
+  {
+    "id": "apy",
+    "abbr": "APY",
+    "term": "Annual Percentage Yield",
+    "category": "DeFi",
+    "level": "intermediate",
+    "plainEnglish": "The yearly return on your investment including compounding — the most commonly quoted figure for staking and lending rewards.",
+    "technical": "Annualised return including compounding. Commonly used to express staking and lending rewards.",
+    "analogy": "Like a savings account interest rate, but compounding is already baked in."
+  },
+  {
+    "id": "apr",
+    "abbr": "APR",
+    "term": "Annual Percentage Rate",
+    "category": "DeFi",
+    "level": "intermediate",
+    "plainEnglish": "The yearly return on your investment without factoring in compounding. Often used for borrowing costs.",
+    "technical": "Annualised return excluding compounding. Often used for borrowing costs or simple reward rates.",
+    "analogy": "The base rate before reinvestment kicks in — always lower than APY for the same underlying return."
+  },
+  {
+    "id": "staking",
+    "abbr": "Staking",
+    "term": "Staking",
+    "category": "DeFi",
+    "level": "intermediate",
+    "plainEnglish": "Locking up your crypto to help run the network and earn rewards — like a savings account that pays you in the same crypto.",
+    "technical": "Depositing tokens to participate in PoS consensus or protocol mechanics, earning yield in exchange for capital commitment.",
+    "analogy": "Like putting money in a fixed-term deposit, except the blockchain pays you interest instead of a bank."
+  },
+  {
+    "id": "lst",
+    "abbr": "LST",
+    "term": "Liquid Staking Token",
+    "category": "DeFi",
+    "level": "advanced",
+    "plainEnglish": "A token you receive when you stake crypto, which you can still use in DeFi while your original stake keeps earning rewards.",
+    "technical": "A token representing staked assets that can be traded or used in DeFi while the underlying asset earns staking rewards. e.g. stETH, rETH.",
+    "analogy": "Like getting a receipt for your coat at a cloakroom — tradeable and useful while the original item is safely stored."
+  },
+  {
+    "id": "restaking",
+    "abbr": "Restaking",
+    "term": "Restaking",
+    "category": "DeFi",
+    "level": "advanced",
+    "plainEnglish": "Using already-staked crypto to also secure other networks at the same time — earning multiple layers of yield on the same capital.",
+    "technical": "Using already-staked tokens (e.g. stETH) to secure additional protocols simultaneously, compounding capital efficiency and yield. e.g. EigenLayer enables restaking on Ethereum.",
+    "analogy": "Like using the same deposit to guarantee two different loans simultaneously — your capital does double duty."
+  },
+  {
+    "id": "lrt",
+    "abbr": "LRT",
+    "term": "Liquid Restaking Token",
+    "category": "DeFi",
+    "level": "advanced",
+    "plainEnglish": "A token representing restaked assets that stays liquid and usable in DeFi — like an LST but for restaked positions.",
+    "technical": "A receipt token representing restaked assets that remains liquid and usable across DeFi, similar to LSTs but for restaked positions. e.g. eETH, pufETH.",
+    "analogy": "A receipt for your restaked assets that you can still spend elsewhere."
+  },
+  {
+    "id": "cex",
+    "abbr": "CEX",
+    "term": "Centralised Exchange",
+    "category": "Trading",
+    "level": "beginner",
+    "plainEnglish": "A crypto exchange run by a company — like Coinbase or Binance. Easy to use but they hold your funds on your behalf.",
+    "technical": "A regulated, company-operated trading venue with custodial control of user funds, order books, and fiat on/off ramps. e.g. Binance, Coinbase, OKX.",
+    "analogy": "Like a regular brokerage. Convenient, but you're trusting the company to keep your money safe."
+  },
+  {
+    "id": "spot",
+    "abbr": "Spot",
+    "term": "Spot Market",
+    "category": "Trading",
+    "level": "beginner",
+    "plainEnglish": "Buying or selling crypto at the current market price for immediate delivery. No leverage, no expiry — you just own the asset.",
+    "technical": "The market for immediate delivery of an asset at current price, as opposed to futures or options contracts.",
+    "analogy": "Like buying groceries at today's price and taking them home right now."
+  },
+  {
+    "id": "perps",
+    "abbr": "Perps",
+    "term": "Perpetual Futures",
+    "category": "Trading",
+    "level": "advanced",
+    "plainEnglish": "A type of trade that lets you bet on price direction using leverage, with no expiry date — you pay a small ongoing fee to hold it.",
+    "technical": "Derivative contracts with no expiry, tracking spot price via a funding rate mechanism. Enable leveraged long/short exposure.",
+    "analogy": "Like a bet that never closes until you decide to cancel it — but every day you hold it, there's a small fee."
+  },
+  {
+    "id": "leverage",
+    "abbr": "Leverage",
+    "term": "Leverage",
+    "category": "Trading",
+    "level": "intermediate",
+    "plainEnglish": "Borrowing money to make a bigger trade than your balance allows. It multiplies gains — but also multiplies losses. High risk.",
+    "technical": "Capital borrowed from an exchange to increase position size. A 10x leveraged position amplifies both PnL and liquidation risk by 10x.",
+    "analogy": "Using a mortgage to buy property. You control a $500k asset with $50k down. Gains and losses are amplified 10x."
+  },
+  {
+    "id": "liquidation",
+    "abbr": "Liquidation",
+    "term": "Liquidation",
+    "category": "Trading",
+    "level": "intermediate",
+    "plainEnglish": "When a leveraged trade goes so far against you that the exchange automatically closes it to stop further losses — and you lose your margin.",
+    "technical": "Forced closure of a leveraged position when losses exceed the maintenance margin. Results in partial or total loss of collateral.",
+    "analogy": "The bank repossessing a house when mortgage payments stop. The exchange takes back control of the position."
+  },
+  {
+    "id": "funding-rate",
+    "abbr": "Funding Rate",
+    "term": "Funding Rate",
+    "category": "Trading",
+    "level": "advanced",
+    "plainEnglish": "A fee that perpetual futures traders pay each other periodically. If more people are betting on prices going up, longs pay shorts — and vice versa.",
+    "technical": "A periodic payment (typically every 8hrs) between long and short perp holders to keep the mark price anchored to spot. Positive = longs pay shorts.",
+    "analogy": "Like a popularity tax. If everyone bets one way, you pay a small fee for being on the crowded side."
+  },
+  {
+    "id": "oi",
+    "abbr": "OI",
+    "term": "Open Interest",
+    "category": "Trading",
+    "level": "advanced",
+    "plainEnglish": "The total value of all open derivative positions in a market. High open interest signals elevated leverage and speculative activity.",
+    "technical": "The total value of outstanding derivatives contracts (futures/options) that have not been settled. High OI = elevated leverage in the market.",
+    "analogy": "Like counting how many active bets are on the table at a casino at any given moment."
+  },
+  {
+    "id": "pnl",
+    "abbr": "PnL",
+    "term": "Profit and Loss",
+    "category": "Trading",
+    "level": "beginner",
+    "plainEnglish": "Your net gain or loss on a trade or portfolio. Unrealised means the position is still open; realised means you've closed it.",
+    "technical": "Net gain or loss on a position or portfolio. Unrealised PnL reflects open positions; realised PnL is locked in on close.",
+    "analogy": "Like checking your property's value vs what you paid — unrealised until you actually sell."
+  },
+  {
+    "id": "roi",
+    "abbr": "ROI",
+    "term": "Return on Investment",
+    "category": "Trading",
+    "level": "beginner",
+    "plainEnglish": "The percentage gain or loss on your investment. How much you made (or lost) relative to what you put in.",
+    "technical": "Percentage gain or loss relative to the amount invested. (Profit ÷ Cost) × 100.",
+    "analogy": "Invest $1,000, get back $1,500 — that's a 50% ROI."
+  },
+  {
+    "id": "dca",
+    "abbr": "DCA",
+    "term": "Dollar Cost Averaging",
+    "category": "Trading",
+    "level": "beginner",
+    "plainEnglish": "Buying a fixed dollar amount at regular intervals (e.g. $100 every week) instead of trying to time the perfect entry.",
+    "technical": "A systematic investment strategy reducing average entry cost and timing risk by spreading purchases over regular intervals.",
+    "analogy": "Like a direct debit into savings — steady, boring, and removes the stress of guessing when to buy."
+  },
+  {
+    "id": "sl-tp",
+    "abbr": "SL / TP",
+    "term": "Stop Loss / Take Profit",
+    "category": "Trading",
+    "level": "intermediate",
+    "plainEnglish": "Pre-set orders that automatically close your trade when price hits a loss limit (stop loss) or a profit target (take profit).",
+    "technical": "Pre-set order levels that automatically close a position when price hits a loss threshold (SL) or profit target (TP).",
+    "analogy": "Like setting an alarm — one wakes you up when things go bad, the other when you've hit your goal."
+  },
+  {
+    "id": "otc",
+    "abbr": "OTC",
+    "term": "Over the Counter",
+    "category": "Trading",
+    "level": "intermediate",
+    "plainEnglish": "Large trades done privately between two parties, outside a public exchange — to avoid moving the market price.",
+    "technical": "Large trades executed directly between two parties outside of a public exchange, often to avoid price impact.",
+    "analogy": "Like buying a large quantity of property directly from the owner to avoid a bidding war pushing prices up."
+  },
+  {
+    "id": "mm",
+    "abbr": "MM",
+    "term": "Market Maker",
+    "category": "Trading",
+    "level": "advanced",
+    "plainEnglish": "An entity that constantly offers to buy and sell a token at slightly different prices, keeping markets liquid and earning the difference.",
+    "technical": "An entity that continuously quotes both buy and sell prices to provide liquidity to a market, profiting from the bid-ask spread.",
+    "analogy": "Like a currency exchange booth — always willing to buy and sell, making a small margin on each transaction."
+  },
+  {
+    "id": "slippage",
+    "abbr": "Slippage",
+    "term": "Slippage",
+    "category": "Trading",
+    "level": "intermediate",
+    "plainEnglish": "The difference between the price you expected to trade at and the price you actually got — usually caused by low liquidity or big order size.",
+    "technical": "The difference between the expected price of a trade and the actual executed price, caused by insufficient liquidity or rapid price movement.",
+    "analogy": "Ordering a coffee at $4 but by the time it's made the price has changed to $4.30 — that's slippage."
+  },
+  {
+    "id": "twap",
+    "abbr": "TWAP",
+    "term": "Time Weighted Average Price",
+    "category": "Trading",
+    "level": "advanced",
+    "plainEnglish": "A strategy that splits a large order into smaller pieces over time to get a fair average price without moving the market.",
+    "technical": "An execution strategy (or pricing metric) that averages price over a set time window to reduce market impact.",
+    "analogy": "Instead of buying 1,000 apples at once and driving up the price, you buy 100 a day for 10 days."
+  },
+  {
+    "id": "ath",
+    "abbr": "ATH",
+    "term": "All-Time High",
+    "category": "Trading",
+    "level": "beginner",
+    "plainEnglish": "The highest price a cryptocurrency has ever traded at. Investors watch this as a key psychological level.",
+    "technical": "Historical absolute maximum price data point. Frequently acts as resistance that must be broken to enter price discovery.",
+    "analogy": "Like a mountain's summit — everyone tracks whether the next rally breaks the previous peak."
+  },
+  {
+    "id": "atl",
+    "abbr": "ATL",
+    "term": "All-Time Low",
+    "category": "Trading",
+    "level": "beginner",
+    "plainEnglish": "The lowest price a cryptocurrency has ever traded at. Often watched as a floor or capitulation point.",
+    "technical": "Historical absolute minimum price data point. Frequently acts as a support reference or capitulation marker.",
+    "analogy": "The bottom of the valley — if it breaks below, there's no historical support left."
+  },
+  {
+    "id": "fomo",
+    "abbr": "FOMO",
+    "term": "Fear of Missing Out",
+    "category": "Trading",
+    "level": "beginner",
+    "plainEnglish": "The anxiety of watching a price rocket up and buying in because you don't want to miss the gains — often at the worst time.",
+    "technical": "An emotional bias driving reactive, late-cycle purchases near price peaks. A key driver of retail-led market tops.",
+    "analogy": "Jumping into a taxi that's already halfway to the destination, paying full fare, and arriving just as it ends."
+  },
+  {
+    "id": "fud",
+    "abbr": "FUD",
+    "term": "Fear, Uncertainty & Doubt",
+    "category": "Trading",
+    "level": "beginner",
+    "plainEnglish": "Negative or misleading information spread to scare people into selling. Can be genuine concerns or deliberate manipulation.",
+    "technical": "Negative information (factual or fabricated) that suppresses sentiment and drives sell-side pressure. Often used as a manipulation tactic.",
+    "analogy": "Like a rumour spreading through a crowd that there's a fire — sometimes true, often exaggerated to cause panic."
+  },
+  {
+    "id": "bull-bear",
+    "abbr": "Bull / Bear",
+    "term": "Bull & Bear Market",
+    "category": "Trading",
+    "level": "beginner",
+    "plainEnglish": "Bull market = prices going up, everyone optimistic. Bear market = prices falling, sentiment negative.",
+    "technical": "Bull: a sustained period of price appreciation and positive sentiment. Bear: prolonged drawdown typically exceeding 20% from peak.",
+    "analogy": "A bull charges upward with its horns. A bear swipes down with its paw. The animals match the market direction."
+  },
+  {
+    "id": "volatility",
+    "abbr": "Volatility",
+    "term": "Price Volatility",
+    "category": "Trading",
+    "level": "beginner",
+    "plainEnglish": "How dramatically and quickly a price moves up or down. Crypto is highly volatile — big swings are completely normal.",
+    "technical": "The statistical measure of price dispersion over time, typically expressed as annualised standard deviation or implied vol from options.",
+    "analogy": "Crypto is a roller coaster. Traditional stocks are a train. Both move, but the ride feels very different."
+  },
+  {
+    "id": "liquidity",
+    "abbr": "Liquidity",
+    "term": "Market Liquidity",
+    "category": "Trading",
+    "level": "beginner",
+    "plainEnglish": "How easily you can buy or sell something without moving the price. High liquidity = easy to trade. Low liquidity = big price impact.",
+    "technical": "The depth of a market's ability to absorb buy/sell orders without significant price impact. Measured by bid-ask spread and order book depth.",
+    "analogy": "Water vs. honey. Water pours instantly (liquid market). Honey moves slowly and you feel resistance (illiquid market)."
+  },
+  {
+    "id": "beta",
+    "abbr": "Beta",
+    "term": "Market Beta",
+    "category": "Trading",
+    "level": "intermediate",
+    "plainEnglish": "How closely an altcoin follows Bitcoin's price movements — high beta means it amplifies BTC's moves up and down.",
+    "technical": "In crypto context: a token that mirrors or amplifies moves of a larger asset. Also used loosely for market exposure. e.g. altcoins are often described as 'BTC beta'.",
+    "analogy": "If Bitcoin sneezes, high-beta altcoins catch a cold. Or a boom — it goes both ways."
+  },
+  {
+    "id": "stablecoin",
+    "abbr": "Stablecoin",
+    "term": "Stablecoin",
+    "category": "General",
+    "level": "beginner",
+    "plainEnglish": "A crypto token designed to always be worth $1 (or another fixed amount). Useful for holding value without wild price swings.",
+    "technical": "A token pegged to a stable asset (typically USD) via fiat reserves, crypto collateral, or algorithmic mechanisms. e.g. USDC, USDT, DAI.",
+    "analogy": "The calm middle of crypto — like digital cash that lives on the blockchain."
+  },
+  {
+    "id": "peg",
+    "abbr": "Peg",
+    "term": "Price Peg",
+    "category": "General",
+    "level": "intermediate",
+    "plainEnglish": "The mechanism keeping a stablecoin's price fixed at $1. If the peg breaks, the stablecoin can rapidly lose its value.",
+    "technical": "A mechanism maintaining a token's price at a fixed value relative to another asset. Depegging is a major risk event.",
+    "analogy": "Like a currency peg between countries — maintained through active effort, and a depegging event can cause a crisis."
+  },
+  {
+    "id": "market-cap",
+    "abbr": "Market Cap",
+    "term": "Market Capitalisation",
+    "category": "General",
+    "level": "beginner",
+    "plainEnglish": "The total value of a cryptocurrency — calculated by multiplying the current price by how many coins are in circulation.",
+    "technical": "Circulating supply × current price. The primary metric for ranking and comparing crypto asset sizes.",
+    "analogy": "If one share costs $10 and there are 1 million shares, the company is worth $10 million. Same idea for crypto."
+  },
+  {
+    "id": "fdv",
+    "abbr": "FDV",
+    "term": "Fully Diluted Valuation",
+    "category": "General",
+    "level": "intermediate",
+    "plainEnglish": "What a project would be worth if every token that will ever exist was already in circulation — including locked and unvested ones.",
+    "technical": "Market cap if all tokens (including not yet in circulation) were counted at current price. Useful for comparing real vs. theoretical supply.",
+    "analogy": "Like valuing a company including all future stock options, not just today's shares. Useful for spotting overvaluation."
+  },
+  {
+    "id": "circ-supply",
+    "abbr": "Circ Supply",
+    "term": "Circulating Supply",
+    "category": "General",
+    "level": "beginner",
+    "plainEnglish": "The number of tokens currently available and tradeable in the open market — not locked, vested, or yet to be minted.",
+    "technical": "The number of tokens currently available and tradeable in the open market.",
+    "analogy": "Like the number of shares of a company that are actually trading on the stock market right now."
+  },
+  {
+    "id": "tokenomics",
+    "abbr": "Tokenomics",
+    "term": "Token Economics",
+    "category": "General",
+    "level": "intermediate",
+    "plainEnglish": "The economic design of a crypto token — how many exist, who gets them, when they unlock, and what gives the token actual value.",
+    "technical": "The full economic architecture of a token: supply mechanics, distribution schedule, vesting, inflation/deflation, and value capture design.",
+    "analogy": "Like designing the rules of a game's in-game currency: how much exists, how you earn it, and why people want it."
+  },
+  {
+    "id": "emission",
+    "abbr": "Emission",
+    "term": "Token Emission",
+    "category": "General",
+    "level": "intermediate",
+    "plainEnglish": "The rate at which new tokens are created and released into circulation — usually as rewards for stakers or liquidity providers.",
+    "technical": "The rate at which new tokens are created and distributed by a protocol, often as staking or liquidity mining rewards.",
+    "analogy": "Like a central bank printing money — too much too fast dilutes value; a controlled rate sustains incentives."
+  },
+  {
+    "id": "burn",
+    "abbr": "Burn",
+    "term": "Token Burn",
+    "category": "General",
+    "level": "intermediate",
+    "plainEnglish": "Permanently destroying tokens by sending them to an address no one can access — reducing supply to create deflationary pressure.",
+    "technical": "The permanent removal of tokens from circulation by sending them to an unspendable address, reducing supply to create deflationary pressure. e.g. Ethereum burns base fees via EIP-1559.",
+    "analogy": "Like a company buying back and shredding its own shares — less supply can mean each remaining one is worth more."
+  },
+  {
+    "id": "halving",
+    "abbr": "Halving",
+    "term": "Halving",
+    "category": "General",
+    "level": "intermediate",
+    "plainEnglish": "A pre-scheduled event (every ~4 years for Bitcoin) that cuts the reward miners earn by 50%, reducing how much new Bitcoin enters circulation.",
+    "technical": "A pre-programmed event (every ~4 years for Bitcoin) that cuts the block reward for miners by 50%, reducing new supply issuance. e.g. Bitcoin's 4th halving occurred April 2024.",
+    "analogy": "Like a gold mine that suddenly produces half as much gold — same demand, less new supply usually pushes the price up."
+  },
+  {
+    "id": "vesting",
+    "abbr": "Vesting",
+    "term": "Token Vesting",
+    "category": "General",
+    "level": "intermediate",
+    "plainEnglish": "A schedule that gradually releases tokens over time so insiders and investors can't dump everything immediately after launch.",
+    "technical": "A time-locked token release schedule for team, investors, and advisors to prevent immediate supply dumps post-TGE.",
+    "analogy": "Like an employment contract where you earn your shares over 4 years — not all on day one."
+  },
+  {
+    "id": "cliff",
+    "abbr": "Cliff",
+    "term": "Vesting Cliff",
+    "category": "General",
+    "level": "intermediate",
+    "plainEnglish": "A waiting period before any tokens start vesting. After the cliff, tokens begin releasing gradually.",
+    "technical": "A period before vesting begins where no tokens are released. After the cliff, vesting typically begins linearly. e.g. 1-year cliff, then 3 years linear vesting.",
+    "analogy": "Like a job probation period — you don't earn equity until you've passed the 12-month mark, then it starts accruing."
+  },
+  {
+    "id": "tge",
+    "abbr": "TGE",
+    "term": "Token Generation Event",
+    "category": "General",
+    "level": "intermediate",
+    "plainEnglish": "The moment a project's token is officially created and distributed — the starting gun for the token's life on-chain.",
+    "technical": "The moment a project's token is officially created and distributed, often via ICO, IDO, or airdrop.",
+    "analogy": "Like a company's IPO day — when shares officially go live and start trading."
+  },
+  {
+    "id": "ico",
+    "abbr": "ICO",
+    "term": "Initial Coin Offering",
+    "category": "General",
+    "level": "intermediate",
+    "plainEnglish": "A fundraising method where a project sells tokens to investors before launch. Largely replaced by more decentralised methods.",
+    "technical": "A fundraising method where a project sells tokens to investors before launch. Largely replaced by IDOs and private rounds.",
+    "analogy": "Like a crowdfunding campaign — buy in early, get tokens, hope the project delivers."
+  },
+  {
+    "id": "ieo",
+    "abbr": "IEO",
+    "term": "Initial Exchange Offering",
+    "category": "General",
+    "level": "intermediate",
+    "plainEnglish": "A token launch run through a centralised exchange, which vets the project and hosts the sale for its users.",
+    "technical": "A token launch conducted through a centralised exchange, which vets the project and facilitates the sale.",
+    "analogy": "Like a shopping centre hosting a new brand's launch event — the venue lends its credibility to the new entrant."
+  },
+  {
+    "id": "airdrop",
+    "abbr": "Airdrop",
+    "term": "Airdrop",
+    "category": "General",
+    "level": "beginner",
+    "plainEnglish": "When a project sends free tokens to your wallet — usually to reward early users or grow their community.",
+    "technical": "Gratuitous token distribution to addresses meeting criteria — bootstraps community, rewards early users, and drives adoption.",
+    "analogy": "Like a loyalty bonus. Use the platform early enough, and you get rewarded when the token launches."
+  },
+  {
+    "id": "dao",
+    "abbr": "DAO",
+    "term": "Decentralised Autonomous Organisation",
+    "category": "General",
+    "level": "intermediate",
+    "plainEnglish": "An organisation run by its token holders through voting, with rules written in code rather than in a company's legal documents.",
+    "technical": "A governance structure where token holders vote on protocol decisions, with rules enforced by smart contracts rather than legal entities. e.g. Uniswap DAO governs the Uniswap protocol.",
+    "analogy": "Like a co-op where every member gets a vote, the rules are transparent, and no single person is in charge."
+  },
+  {
+    "id": "nft",
+    "abbr": "NFT",
+    "term": "Non-Fungible Token",
+    "category": "General",
+    "level": "beginner",
+    "plainEnglish": "A unique digital ownership certificate on the blockchain. Unlike regular crypto, each NFT is one-of-a-kind and can't be swapped like-for-like.",
+    "technical": "A unique on-chain token representing ownership of a distinct asset — art, collectibles, IP rights, or access passes.",
+    "analogy": "Like a signed original painting vs. a printed copy. Both look the same, but only one is the real thing with provenance."
+  },
+  {
+    "id": "ft",
+    "abbr": "FT",
+    "term": "Fungible Token",
+    "category": "General",
+    "level": "beginner",
+    "plainEnglish": "A token where every unit is identical and interchangeable — like regular money. One ETH is always equal to another ETH.",
+    "technical": "A token where every unit is identical and interchangeable, like ETH or USDC.",
+    "analogy": "Like a $10 note — it doesn't matter which specific one you have, they're all worth the same."
+  },
+  {
+    "id": "kyc-aml",
+    "abbr": "KYC / AML",
+    "term": "Know Your Customer / Anti-Money Laundering",
+    "category": "General",
+    "level": "beginner",
+    "plainEnglish": "The identity verification and monitoring processes that regulated exchanges must follow to confirm users are who they say they are.",
+    "technical": "Regulatory compliance requirements for exchanges and financial services to verify user identity and monitor for suspicious activity.",
+    "analogy": "Like showing your passport to open a bank account — required by law for any regulated financial platform."
+  },
+  {
+    "id": "tradfi",
+    "abbr": "TradFi",
+    "term": "Traditional Finance",
+    "category": "General",
+    "level": "beginner",
+    "plainEnglish": "The conventional financial system — banks, stock exchanges, hedge funds, and brokerages. Often contrasted with DeFi.",
+    "technical": "Conventional financial institutions and markets — banks, exchanges, hedge funds, brokerages. Often contrasted with DeFi in crypto discourse.",
+    "analogy": "The old world. Everything that existed before crypto — your bank, your broker, the stock market."
+  },
+  {
+    "id": "cefi",
+    "abbr": "CeFi",
+    "term": "Centralised Finance",
+    "category": "General",
+    "level": "beginner",
+    "plainEnglish": "Crypto services run by companies — like exchanges or lending platforms. A middle ground between traditional banks and fully decentralised DeFi.",
+    "technical": "Crypto services operated by centralised companies (like CEXs or lending platforms) — a middle ground between TradFi and DeFi.",
+    "analogy": "Like an online bank that uses crypto — still run by a company, but built on blockchain rails."
+  },
+  {
+    "id": "vc",
+    "abbr": "VC",
+    "term": "Venture Capital",
+    "category": "General",
+    "level": "intermediate",
+    "plainEnglish": "Investment firms that fund early-stage crypto projects in exchange for discounted token allocations — which often vest and get sold after launch.",
+    "technical": "Private investment firms that fund early-stage crypto projects in exchange for token allocations at discounted prices. Can be major sell-side pressure at unlock.",
+    "analogy": "Like an angel investor — they get in cheap, support early growth, and eventually take profit as tokens unlock."
+  },
+  {
+    "id": "rwa",
+    "abbr": "RWA",
+    "term": "Real World Assets",
+    "category": "Real World Assets",
+    "level": "intermediate",
+    "plainEnglish": "Tokenising real-world things — property, bonds, company shares — so they can be traded and used on the blockchain like crypto.",
+    "technical": "On-chain representations of off-chain assets including real estate, treasuries, private credit, and commodities via tokenisation. e.g. BlackRock's BUIDL fund tokenises US Treasury exposure on Ethereum.",
+    "analogy": "Turning a physical property deed into a digital token you can send to anyone in the world in seconds."
+  },
+  {
+    "id": "tokenisation",
+    "abbr": "Tokenisation",
+    "term": "Asset Tokenisation",
+    "category": "Real World Assets",
+    "level": "intermediate",
+    "plainEnglish": "Converting ownership of a real-world asset into a digital token on the blockchain — making it easier to buy, sell, and transfer fractions of it.",
+    "technical": "The process of representing ownership rights to a real-world asset as a blockchain-based token, enabling fractional ownership and on-chain settlement.",
+    "analogy": "Like turning a whole property into 1,000 digital shares — suddenly anyone can own a slice."
+  },
+  {
+    "id": "alpha",
+    "abbr": "Alpha",
+    "term": "Alpha",
+    "category": "Culture & Slang",
+    "level": "intermediate",
+    "plainEnglish": "Early, exclusive information or insight that gives you an edge — knowing about a project or trade before the crowd does.",
+    "technical": "Proprietary, actionable market intelligence or investment theses that generate excess returns beyond the market benchmark.",
+    "analogy": "Like a friend who works in property telling you about a neighbourhood about to boom before anyone else has heard."
+  },
+  {
+    "id": "wagmi",
+    "abbr": "WAGMI",
+    "term": "We're All Gonna Make It",
+    "category": "Culture & Slang",
+    "level": "beginner",
+    "plainEnglish": "A rallying cry of collective optimism — used to encourage the community during downturns or to celebrate wins together.",
+    "technical": "Bullish community sentiment expressing collective optimism about crypto's future. Often used to encourage during downturns.",
+    "analogy": "Like a team huddle chant before a match. Pure morale boost."
+  },
+  {
+    "id": "ngmi",
+    "abbr": "NGMI",
+    "term": "Not Gonna Make It",
+    "category": "Culture & Slang",
+    "level": "beginner",
+    "plainEnglish": "Used to call out a bad decision or bearish take — the opposite of WAGMI. Usually meant light-heartedly.",
+    "technical": "Used to mock poor decisions or bearish takes. Opposite of WAGMI.",
+    "analogy": "Like telling a friend they're making a mistake. Crypto Twitter's version of friendly roasting."
+  },
+  {
+    "id": "dyor",
+    "abbr": "DYOR",
+    "term": "Do Your Own Research",
+    "category": "Culture & Slang",
+    "level": "beginner",
+    "plainEnglish": "A reminder that you should always verify information yourself before investing, no matter how confident someone sounds.",
+    "technical": "A disclaimer and community norm emphasising independent verification of investment theses before capital deployment.",
+    "analogy": "Don't buy a car just because a stranger at a party told you it's a great deal. Check it yourself first."
+  },
+  {
+    "id": "nfa",
+    "abbr": "NFA",
+    "term": "Not Financial Advice",
+    "category": "Culture & Slang",
+    "level": "beginner",
+    "plainEnglish": "A disclaimer people add when sharing opinions or analysis — making clear they're not a licensed financial adviser.",
+    "technical": "A disclaimer noting that shared information or opinions are not professional financial advice. Used extensively on CT.",
+    "analogy": "Like a friend saying 'I'm not a doctor, but...' before giving health advice."
+  },
+  {
+    "id": "ct",
+    "abbr": "CT",
+    "term": "Crypto Twitter / X",
+    "category": "Culture & Slang",
+    "level": "beginner",
+    "plainEnglish": "The crypto community on X (formerly Twitter) — a primary source of news, analysis, narratives, alpha, and noise.",
+    "technical": "The crypto community on Twitter/X — a primary source of alpha, analysis, narratives, and noise.",
+    "analogy": "The trading floor of crypto discourse. Fast, loud, and you need to filter signal from noise."
+  },
+  {
+    "id": "kol",
+    "abbr": "KOL",
+    "term": "Key Opinion Leader",
+    "category": "Culture & Slang",
+    "level": "intermediate",
+    "plainEnglish": "An influential person in the space whose commentary or endorsement can move markets and shape narratives. Often paid to promote projects.",
+    "technical": "An influential figure in the space whose commentary or endorsement can move markets or narratives. Often paid for project promotion.",
+    "analogy": "Like a celebrity endorsement — their reach drives attention, for better or worse."
+  },
+  {
+    "id": "rug-pull",
+    "abbr": "Rug Pull",
+    "term": "Rug Pull",
+    "category": "Culture & Slang",
+    "level": "beginner",
+    "plainEnglish": "A scam where the people behind a project suddenly disappear with everyone's money, usually by draining the liquidity pool.",
+    "technical": "An exit scam where founders abandon a project and extract funds via liquidity removal, token dumps, or treasury drainage.",
+    "analogy": "Like a restaurant taking prepaid bookings for an opening night, collecting deposits, and never opening."
+  },
+  {
+    "id": "degen",
+    "abbr": "Degen",
+    "term": "Degen / Degenerate",
+    "category": "Culture & Slang",
+    "level": "beginner",
+    "plainEnglish": "A high-risk, high-reward trader who chases speculative opportunities aggressively. Worn as a badge of honour in the space.",
+    "technical": "High-risk, high-reward traders who pursue speculative opportunities aggressively. A self-applied badge of honour in the space.",
+    "analogy": "Like a poker player who always goes all-in — thrilling, chaotic, and not for the faint-hearted."
+  },
+  {
+    "id": "safu",
+    "abbr": "SAFU",
+    "term": "Secure Asset Fund for Users",
+    "category": "Culture & Slang",
+    "level": "beginner",
+    "plainEnglish": "Originally a Binance emergency insurance fund. Now used ironically as slang for 'funds are safe' — often when they clearly aren't.",
+    "technical": "Originally a Binance emergency fund; now used broadly as slang for 'funds are safe' with ironic connotations.",
+    "analogy": "Like a fire extinguisher emoji pinned to a burning building. Reassurance with a wink."
+  },
+  {
+    "id": "gm-gn",
+    "abbr": "GM / GN",
+    "term": "Good Morning / Good Night",
+    "category": "Culture & Slang",
+    "level": "beginner",
+    "plainEnglish": "Community greetings used across crypto Twitter and Discord to signal presence and positive vibes. Simple but culturally significant.",
+    "technical": "Community greeting ritual common across crypto Twitter and Discord, signalling presence and positivity.",
+    "analogy": "Like tipping your hat to regulars in a pub. It's about belonging to the community."
+  },
+  {
+    "id": "hodl",
+    "abbr": "HODL",
+    "term": "Hold On for Dear Life",
+    "category": "Culture & Slang",
+    "level": "beginner",
+    "plainEnglish": "Crypto slang for holding your investment long-term no matter how volatile prices get, rather than panic-selling during dips.",
+    "technical": "A long-term conviction holding strategy. Originating from a 2013 forum typo, now a widely adopted community term.",
+    "analogy": "Like not selling your house every time the property market dips. Long-term conviction over short-term fear."
+  },
+  {
+    "id": "narrative",
+    "abbr": "Narrative",
+    "term": "Market Narrative",
+    "category": "Narratives",
+    "level": "intermediate",
+    "plainEnglish": "The main story or theme driving money into a sector — e.g. 'AI crypto' or 'real world assets'. Narratives rotate as the cycle progresses.",
+    "technical": "The dominant thematic driver of capital inflows into a sector within a market cycle. Narratives rotate and often self-fulfil.",
+    "analogy": "Like fashion trends. Money follows the theme of the moment — last cycle it was NFTs, next it's something else."
+  },
+  {
+    "id": "rotation",
+    "abbr": "Rotation",
+    "term": "Capital Rotation",
+    "category": "Narratives",
+    "level": "intermediate",
+    "plainEnglish": "The movement of money from one sector or asset to another as market cycles progress. BTC → ETH → altcoins is the classic pattern.",
+    "technical": "The movement of funds from one sector or asset to another. BTC → ETH → alts is a classic cycle rotation pattern.",
+    "analogy": "Like a crowd moving from one bar to the next at a festival — the energy follows where the action is."
+  },
+  {
+    "id": "depin",
+    "abbr": "DePIN",
+    "term": "Decentralised Physical Infrastructure Networks",
+    "category": "Narratives",
+    "level": "intermediate",
+    "plainEnglish": "Projects that pay people in crypto for contributing real-world resources — like WiFi hotspots, storage space, or computing power.",
+    "technical": "Blockchain-incentivised networks where token rewards compensate participants for providing physical infrastructure — compute, bandwidth, storage, energy. e.g. Helium (wireless), Akash (compute), Filecoin (storage).",
+    "analogy": "Like Airbnb but for physical infrastructure. You share a resource, the network pays you."
+  },
+  {
+    "id": "ai-crypto",
+    "abbr": "AI x Crypto",
+    "term": "AI & Crypto Convergence",
+    "category": "Narratives",
+    "level": "intermediate",
+    "plainEnglish": "The growing intersection between artificial intelligence and blockchain — AI agents that transact on-chain, decentralised compute for AI, verifiable AI outputs.",
+    "technical": "The intersection of AI and blockchain — covering AI agents transacting on-chain, decentralised compute for AI, and verifiable AI inference. e.g. Bittensor (TAO), Fetch.ai (ASI), Gensyn.",
+    "analogy": "Like giving robots a bank account and a job — AI agents can now own wallets, earn, and pay autonomously on-chain."
+  },
+  {
+    "id": "tao",
+    "abbr": "TAO",
+    "term": "Bittensor",
+    "category": "Narratives",
+    "level": "advanced",
+    "plainEnglish": "A decentralised AI network where independent AI subnets compete to produce the best outputs, with validators rewarding the best performers in TAO tokens.",
+    "technical": "A decentralised AI network where subnets compete to produce the best AI outputs and validators reward top performers with TAO tokens.",
+    "analogy": "Like an AI Olympics — different teams compete with their models, and the best ones get paid."
+  },
+  {
+    "id": "socialfi",
+    "abbr": "SocialFi",
+    "term": "Social Finance",
+    "category": "Narratives",
+    "level": "intermediate",
+    "plainEnglish": "Platforms that merge social media with crypto — turning followers, content, and attention into tradeable assets with real monetary value.",
+    "technical": "Platforms merging social media with tokenised creator economies — followers, engagement, and content ownership become tradeable. e.g. Friend.tech, Farcaster.",
+    "analogy": "Like if your Twitter followers were stocks you could buy and sell — your social influence becomes a financial asset."
+  },
+  {
+    "id": "gamefi",
+    "abbr": "GameFi",
+    "term": "Gaming Finance",
+    "category": "Narratives",
+    "level": "intermediate",
+    "plainEnglish": "Blockchain games where in-game assets and currencies have real monetary value — you can earn, trade, and cash out.",
+    "technical": "Blockchain games with token-based economies where in-game assets (NFTs, tokens) have real monetary value. Play-to-earn model.",
+    "analogy": "Like if the items you earned in a video game could be sold for real money on a public marketplace."
+  },
+  {
+    "id": "p2e",
+    "abbr": "P2E",
+    "term": "Play to Earn",
+    "category": "Narratives",
+    "level": "beginner",
+    "plainEnglish": "A gaming model where players earn cryptocurrency or NFTs through gameplay — turning entertainment into a source of income.",
+    "technical": "A GameFi model where players earn cryptocurrency or NFTs through gameplay, turning entertainment into income.",
+    "analogy": "Like getting paid to play video games — your time and skill translate into real earnings."
+  }
+]
